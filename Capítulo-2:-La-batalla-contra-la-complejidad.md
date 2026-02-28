@@ -68,5 +68,9 @@ En esta tabla se recopilan los datos anteriores
 
 Observamos cómo si duplicamos N, el tiempo se multiplica por 4 aproximadamente. Por ejemplo, al pasar de N=20 a N=40, el tiempo pasa de 4 a 16 (4 * 4 = 16). Al pasar de N=50 a N=100, el tiempo pasa de 25 a 95 (4*25 = 100)
 
+### Ejercicio para el lector
+
+Piensa en un algoritmo para contar duplicados en un vector que consiga evitar este O(n²)
+
 
 
