@@ -5,6 +5,12 @@ En este primer ejemplo se calculan los [números de Bernoulli](https://es.wikipe
 
 Para realizarlo abrimos el **Retro Virtual Machine** con un ZX Spectrum+ y empezamos a escribir el código
 
+En vez de escribirlo desde 0, ya lo tengo yo escrito y guardado en el **estado de esta maquina**: [Bernoulli-bas.rvmstate](https://github.com/Obijuan/Learn-IA-Z80/raw/refs/heads/main/wiki/CH1/Bernoulli-bas.rvmstate)  
+
+Para "abrirlo" basta con entrar en la máquina virtual
+
+![](https://github.com/Obijuan/Learn-IA-Z80/blob/main/wiki/CH1/bernouilli-01.png)  
+
 
 
 
