@@ -83,7 +83,52 @@ En esta tabla se ponen los valores reales con los obtenidos con el ZX Spectrum, 
 
 ### Programa equivalente en python
 
+He migrado el programa a python. He intentado manetener la esencial del original:
 
+```python
+# -------------------------------------------
+# -- Numeros de Bernoulli
+# -------------------------------------------
+
+# -- Numero maximo de Bernoulli a obtener
+N = 14
+
+# -- Lista para almacenar los numeros
+A = [0.0] * (N+2)
+
+print("Numeros de Bernoulli")
+print("--------------------")
+for m in range(N+1):
+    A[m+1] = 1 / (m+1)
+
+    # -- Barrido hacia atras
+    for j in range(m + 1, 1, -1):
+        A[j-1] = (j-1) * (A[j-1] - A[j])
+
+    # -- A(1) es Bm
+    if m == 1 or m % 2 == 0:
+        print(f"B{m}={A[1]}")
+
+print("--------------------\n")
+```
+
+Este es el resultado al ejecutarlo:
+
+```
+Numeros de Bernoulli
+--------------------
+B0=1.0
+B1=0.5
+B2=0.16666666666666663
+B4=-0.03333333333333399
+B6=0.02380952380956758
+B8=-0.03333333333154209
+B10=0.07575757526731397
+B12=-0.2531137033204133
+B14=1.1666676791535875
+--------------------
+```
+Estos valores con mucho más parecidos a los reales
 
 
 
