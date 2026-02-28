@@ -49,7 +49,23 @@ Este es el listado en modo texto:
 200 PRINT "-------------------"
 ```
 
+### Análisis de resultados
 
+Los valores correctos de los 14 primeros números de Bernoulli están disponibles en el artículo de wikipedia: [Número de Bernoulli](https://es.wikipedia.org/wiki/N%C3%BAmero_de_Bernoulli)  
+
+Reproduzco aquí la tabla. Los números impares, a partir de B3, son 0, por eso **NO** se ponen en la tabla
+
+| Bernoulli | Valor exacto | Valor aprox |
+|-----------|--------------|-------------|
+|  B0       | 1            |  1.0        |
+|  B1       | 1/2          |  0.5        |
+|  B2       | 1/6          |  0.166667   |
+|  B4       | -1/30        | -0.033333   |
+|  B6       | 1/42         | 0.0238095   |
+|  B8       | -1/30        | -0.033333   |
+|  B10      | 5/66         | 0.0757576   |
+|  B12      | -691/2730    | -0.253114   |
+|  B14      | 7/6          | 1.1666667   |
 
 
 
