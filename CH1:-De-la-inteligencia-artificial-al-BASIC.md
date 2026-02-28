@@ -11,6 +11,8 @@ Para "abrirlo" basta con entrar en la máquina virtual, desplegar el menú pinch
 
 ![](https://github.com/Obijuan/Learn-IA-Z80/blob/main/wiki/CH1/bernouilli-01.png)  
 
+Se abre el explorador de ficheros. Nos vamos al directorio **Learn-IA-Z80/wiki/CH1** y seleccionamos el archivo **Bernoulli-bas.rvmstate**. Pinchamos en **Open**
+
 
 
 
