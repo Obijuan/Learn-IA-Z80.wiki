@@ -54,3 +54,14 @@ Comenzamos las pruebas. Como es un ZX Spectrum+, la cosa va más lenta que el NE
 
 ![](https://github.com/Obijuan/Learn-IA-Z80/blob/main/wiki/CH2/pasos-05-N100.png)  
 
+En esta tabla se recopilan los datos anteriores
+
+| N  | Pasos | Tiempo (seg) |
+|----|-------|--------------|
+| 10 | 45    | 2            |
+| 20 | 190   | 4            |
+| 40 | 780   | 16           |
+| 50 | 1225  | 25           |
+| 100| 4950  | 95           |
+| 200| | |
+
