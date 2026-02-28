@@ -130,6 +130,14 @@ B14=1.1666676791535875
 ```
 Estos valores con mucho más parecidos a los reales
 
+# 1.5 Cómo usar este libro y configurar tu laboratorio
+
+En este repositorio están todos los archivos:
+
+https://github.com/dfernande132/IA_Z80
+
+
+
 
 
 🚧 TODO 🚧
