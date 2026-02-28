@@ -2,3 +2,35 @@
 
 ## La trampa del programador de BASIC
 
+Este es el programa a probar:
+
+* Programa: **Pasos.bas**
+```basic
+10  REM Laboratorio de Estres O(n**2)
+20  INPUT "Numero de elementos (N): "; n
+30  DIM a(n): REM Crear el array para los datos 
+40  FOR i = 1 TO n: LET a(i) = INT(RND * 1000): NEXT i
+
+60  PRINT "Buscando duplicados en "; n; " elementos..."
+70  REM Iniciamos contador de operaciones
+80  LET pasos=0
+90  FOR i = 1 TO n - 1
+100   FOR j = i + 1 TO n
+110    IF a(i) = a(j) THEN PRINT "Coincidencia en pos "; i; " y "; j
+120    pasos=pasos+1   
+130   NEXT j
+140 NEXT i
+
+170 PRINT "------------------"
+180 PRINT "Proceso finalizado con ";pasos; " pasos"
+```
+
+El programa es para el zx spectrum NEXT, que tiene ligeras diferencias. Por ejemplo en la línea 120, la instrucción para zx spectrum de verdad es `LET pasos = pasos + 1`
+
+Esta es mi versión del programa:
+* **Fichero**: [pasos.rmvstate](https://github.com/Obijuan/Learn-IA-Z80/raw/refs/heads/main/wiki/CH2/pasos.rvmstate)  
+
+![](https://github.com/Obijuan/Learn-IA-Z80/blob/main/wiki/CH2/pasos-01.png)  
+
+
+
