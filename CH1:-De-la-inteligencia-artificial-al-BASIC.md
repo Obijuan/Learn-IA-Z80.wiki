@@ -7,7 +7,7 @@ Para realizarlo abrimos el **Retro Virtual Machine** con un ZX Spectrum+ y empez
 
 En vez de escribirlo desde 0, ya lo tengo yo escrito y guardado en el **estado de esta maquina**: [Bernoulli-bas.rvmstate](https://github.com/Obijuan/Learn-IA-Z80/raw/refs/heads/main/wiki/CH1/Bernoulli-bas.rvmstate)  
 
-Para "abrirlo" basta con entrar en la máquina virtual
+Para "abrirlo" basta con entrar en la máquina virtual, desplegar el menú pinchando en la parte superior izquierda, y luego seleccionando la opción **Load state...**
 
 ![](https://github.com/Obijuan/Learn-IA-Z80/blob/main/wiki/CH1/bernouilli-01.png)  
 
