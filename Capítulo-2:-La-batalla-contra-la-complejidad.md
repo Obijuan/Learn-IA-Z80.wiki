@@ -32,5 +32,14 @@ Esta es mi versión del programa:
 
 ![](https://github.com/Obijuan/Learn-IA-Z80/blob/main/wiki/CH2/pasos-01.png)  
 
+Comenzamos las pruebas. Como es un ZX Spectrum+, la cosa va más lenta que el NEXT. Esto son los resultados:
+
+* **N=10**. Pasos: 45. Tiempo: 2 segundos
+
+![](https://github.com/Obijuan/Learn-IA-Z80/blob/main/wiki/CH2/pasos-02-N10.png)  
+
+* **N=20**. Pasos: 190. Tiempo: 4 segundos (aprox)
+
+![](https://github.com/Obijuan/Learn-IA-Z80/blob/main/wiki/CH2/pasos-03-N20.png)  
 
 
