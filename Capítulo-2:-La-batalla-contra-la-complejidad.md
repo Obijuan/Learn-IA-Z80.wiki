@@ -62,6 +62,7 @@ En esta tabla se recopilan los datos anteriores
 | 20 | 190   | 4            |
 | 40 | 780   | 16           |
 | 50 | 1225  | 25           |
+| 80 | 3160  | 62           |
 | 100| 4950  | 95           |
 | 200| | |
 
