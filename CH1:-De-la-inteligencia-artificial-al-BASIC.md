@@ -11,7 +11,45 @@ Para "abrirlo" basta con entrar en la máquina virtual, desplegar el menú pinch
 
 ![](https://github.com/Obijuan/Learn-IA-Z80/blob/main/wiki/CH1/bernouilli-01.png)  
 
-Se abre el explorador de ficheros. Nos vamos al directorio **Learn-IA-Z80/wiki/CH1** y seleccionamos el archivo **Bernoulli-bas.rvmstate**. Pinchamos en **Open**
+Se abre el explorador de ficheros. Nos vamos al directorio **Learn-IA-Z80/wiki/CH1** y seleccionamos el archivo **Bernoulli-bas.rvmstate**
+
+![](https://github.com/Obijuan/Learn-IA-Z80/blob/main/wiki/CH1/bernouilli-02.png)  
+
+Pinchamos en **Open**. Nos aparece la máquina en el estado en el que se acaba de ejecutar el programa:
+
+![](https://github.com/Obijuan/Learn-IA-Z80/blob/main/wiki/CH1/bernouilli-03.png)  
+
+Este es el listado del programa, en el ZX Spectrum. Se muestran las líneas desde la 50 hasta la 200 (la última), porque no caben todas:
+
+![](https://github.com/Obijuan/Learn-IA-Z80/blob/main/wiki/CH1/bernouilli-04.png)  
+
+Este es el listado en modo texto:
+
+```basic
+10 REM ==== BERNOULLI.BAS ===
+20 REM BERNOULLI NUMBERS
+21 REM B0..BN (zx SPECTRUM+)
+30 REM Algoritmo de ADA
+40 REM Bm queda en A(1)
+50 REM ======================
+60 LET N=14
+70 DIM A(N+1)
+80 PRINT "Numeros de Bernoulli"
+90 PRINT "--------------------"
+100 FOR m=0 TO N
+110 REM usamos A(m+1) porque en basic los indices empiezan en 1
+120 LET A(m+1)=1/(m+1)
+130 REM Barrido hacia atras
+140 FOR j=m+1 TO 2 STEP -1
+150 LET A(j-1)=(j-1)*(A(j-1)-A(j))
+160 NEXT j
+170 REM A(1) vale Bm
+180 IF m=1 OR m-(INT(m/2)*2)=0 THEN PRINT "B";m;"=";A(1)
+190 NEXT m
+200 PRINT "-------------------"
+```
+
+
 
 
 
