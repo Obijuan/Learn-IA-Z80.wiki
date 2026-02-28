@@ -72,5 +72,13 @@ Observamos cómo si duplicamos N, el tiempo se multiplica por 4 aproximadamente.
 
 Piensa en un algoritmo para contar duplicados en un vector que consiga evitar este O(n²)
 
+🚧 TODO 🚧
 
+# 2.3 Herramientas de cronometraje y visualización
+
+## 2.3.1 Midiendo el Tiempo: El comando TIME
+
+El libro presenta el programa pasos2.bas para el Spectrum Next. Contiene la variable TIME que permite leer el tiempo actual. Esto no está en el ZX-spectrum, por lo que voy a buscar un emulador que soporte el Spectrum Next (Retro Virtuam machine no lo soporta)
+
+Parece que ZesarUX
 
