@@ -67,6 +67,21 @@ Reproduzco aquí la tabla. Los números impares, a partir de B3, son 0, por eso 
 |  B12      | -691/2730    | -0.253114   |
 |  B14      | 7/6          | 1.1666667   |
 
+En esta tabla se ponen los valores reales con los obtenidos con el ZX Spectrum, y el error. A medida que aumenta N, el error también aumenta, debido al redonde. El valor de B14 se DISPARA
+
+| Bernoulli | Valor real | ZX Spectrum | Error   |
+|-----------|------------|-------------|---------|
+| B0        |  1         |  1          |  0      |
+| B1        |  0.5       |  0.5        |  0      |
+| B2        |  0.166667  |  0.16666667 |  0      |
+| B4        | -0.033333  | -0.03333334 | ~0      |
+| B6        | 0.0238095  |  0.02380941 | ~0      |
+| B8        | -0.033333  | -0.03333661 | ~4e-6   |
+| B10       | 0.0757576  |  0.07428263 | ~1.4e-3 |
+| B12       | -0.253114  | -0.55580234 | ~0.3    |
+| B14       | 1.1666667  | -52.978547  | ~52     |
+
+### Programa equivalente en python
 
 
 
