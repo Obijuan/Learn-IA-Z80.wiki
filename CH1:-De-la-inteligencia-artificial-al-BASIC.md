@@ -136,7 +136,7 @@ En este repositorio están todos los archivos:
 
 https://github.com/dfernande132/IA_Z80
 
-
+En cada capítulo se encuentran los ficheros fuente. Los ficheros .tap se pueden cargar en Retro Virtual Machine
 
 
 
