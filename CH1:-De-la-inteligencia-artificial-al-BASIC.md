@@ -138,7 +138,14 @@ https://github.com/dfernande132/IA_Z80
 
 En cada capítulo se encuentran los ficheros fuente. Los ficheros .tap se pueden cargar en Retro Virtual Machine
 
+## Uso de emuladores y herramientas online
 
+Los emuladores que se recomiendan en el libro son:
+
+* **ZESARUX**: https://github.com/chernandezba/zesarux
+* **CSPECT**: https://mdf200.itch.io/cspect
+
+Voy a probar ZESARUX, porque el otro, CSPECT NO es libre
 
 🚧 TODO 🚧
 
