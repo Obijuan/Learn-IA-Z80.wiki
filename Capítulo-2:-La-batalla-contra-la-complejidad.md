@@ -64,5 +64,9 @@ En esta tabla se recopilan los datos anteriores
 | 50 | 1225  | 25           |
 | 80 | 3160  | 62           |
 | 100| 4950  | 95           |
-| 200| | |
+| 200| 19900 | 373          |
+
+Observamos cómo si duplicamos N, el tiempo se multiplica por 4 aproximadamente. Por ejemplo, al pasar de N=20 a N=40, el tiempo pasa de 4 a 16 (4 * 4 = 16). Al pasar de N=50 a N=100, el tiempo pasa de 25 a 95 (4*25 = 100)
+
+
 
