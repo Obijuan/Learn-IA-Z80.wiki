@@ -42,4 +42,12 @@ Comenzamos las pruebas. Como es un ZX Spectrum+, la cosa va más lenta que el NE
 
 ![](https://github.com/Obijuan/Learn-IA-Z80/blob/main/wiki/CH2/pasos-03-N20.png)  
 
+* **N=40**. Pasos: 780. Tiempo: 16 segundos
+
+![](https://github.com/Obijuan/Learn-IA-Z80/blob/main/wiki/CH2/pasos-04-N40.png)  
+
+* **N=50**. Pasos: 1225. Tiempo: 25 segundos (aprox)  
+
+![](https://github.com/Obijuan/Learn-IA-Z80/blob/main/wiki/CH2/pasos-05-N50.png)  
+
 
