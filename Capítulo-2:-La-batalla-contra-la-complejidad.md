@@ -82,3 +82,5 @@ El libro presenta el programa pasos2.bas para el Spectrum Next. Contiene la vari
 
 Parece que ZesarUX sí lo soporta. Lo he conseguido arrancar y va todo ok. Cargo el basicNext... sin embargo no consigo leer la variable TIME. Me dice que la variable no existe...
 
+Sin embargo, leyendo un poco más adelante se indica en el libro cómo hacerlo con el ZX SPECTRUM
+
