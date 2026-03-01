@@ -80,5 +80,5 @@ Piensa en un algoritmo para contar duplicados en un vector que consiga evitar es
 
 El libro presenta el programa pasos2.bas para el Spectrum Next. Contiene la variable TIME que permite leer el tiempo actual. Esto no está en el ZX-spectrum, por lo que voy a buscar un emulador que soporte el Spectrum Next (Retro Virtuam machine no lo soporta)
 
-Parece que ZesarUX
+Parece que ZesarUX sí lo soporta. Lo he conseguido arrancar y va todo ok. Cargo el basicNext... sin embargo no consigo leer la variable TIME. Me dice que la variable no existe...
 
